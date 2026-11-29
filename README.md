@@ -4,7 +4,7 @@ Una guía interactiva para 2.º básico, hecha con HTML, CSS y JavaScript y publ
 
 ## Preparación coeficiente 2 · Lenguaje
 
-La sección `#coef2` reúne preparaciones para pruebas coeficiente 2. Lenguaje incluye 10 actividades con lecturas originales, retroalimentación y pistas, y un ensayo de 44 preguntas con revisión. El ensayo y el progreso se guardan en el navegador para poder continuarlo. Está inspirado en los materiales escolares entregados, sin publicar las pruebas originales ni sus datos personales.
+La sección `#coef2` reúne preparaciones para pruebas coeficiente 2. Lenguaje incluye 10 actividades con lecturas originales, retroalimentación y pistas, y un ensayo de 44 preguntas con lecturas y preguntas independientes y revisión. El ensayo y el progreso se guardan en el navegador para poder continuarlo. Está inspirado en los materiales escolares entregados, sin publicar las pruebas originales ni sus datos personales.
 
 ## Historia y Geografía
 
