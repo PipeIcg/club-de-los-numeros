@@ -2,6 +2,10 @@
 
 Una guía interactiva para 2.º básico, hecha con HTML, CSS y JavaScript y publicada en GitHub Pages. Abrir `index.html` directamente o ejecutar `node scripts/serve.cjs`.
 
+## Preparación coeficiente 2 · Lenguaje
+
+La sección `#coef2` reúne preparaciones para pruebas coeficiente 2. Lenguaje incluye 10 actividades con lecturas originales, retroalimentación y pistas, y un ensayo de 44 preguntas con revisión. El ensayo y el progreso se guardan en el navegador para poder continuarlo. Está inspirado en los materiales escolares entregados, sin publicar las pruebas originales ni sus datos personales.
+
 ## Historia y Geografía
 
 La sección `#historia` contiene siete misiones sobre puntos cardinales, continentes y océanos, elementos del paisaje, zonas naturales de Chile, pueblos originarios, comprensión lectora y análisis de imágenes. Incluye explicaciones, brújula, planisferio con botones para explorar, una lectura, una escena visual, prácticas cortas o completas, pistas, audio del navegador, estrellas y un ensayo de 37 preguntas. Los progresos de Historia se guardan por separado de Matemáticas en el navegador.
@@ -18,4 +22,4 @@ Los datos quedan en `localStorage` del navegador y no se envían a un servidor. 
 
 ## Comprobaciones
 
-Ejecutar `node tests/check.cjs`, `node tests/control.cjs` y `node tests/historia.cjs`. No hay dependencias ni paso de compilación. Para GitHub Pages, publicar la rama `main` desde `/ (root)`.
+Ejecutar `node tests/check.cjs`, `node tests/control.cjs` y `node tests/historia.cjs` y `node tests/lenguaje.cjs`. No hay dependencias ni paso de compilación. Para GitHub Pages, publicar la rama `main` desde `/ (root)`.
