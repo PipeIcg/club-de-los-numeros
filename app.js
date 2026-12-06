@@ -278,6 +278,8 @@ function route() {
   else if(hash==='coef2')renderCoefHome();
   else if(hash==='coef2/lenguaje')renderLanguageHome();
   else if(hash.startsWith('coef2/lenguaje/'))renderLanguageLesson(hash.split('/')[2]);
+  else if(hash==='historia-diciembre')renderDecemberHome();
+  else if(hash.startsWith('historia-diciembre/'))renderDecemberLesson(hash.split('/')[1]);
   else if(hash==='historia')renderHistoryHome();
   else if(hash==='historia/ensayo')startHistory('ensayo');
   else if(hash.startsWith('historia/'))renderHistoryLesson(hash.split('/')[1]);
