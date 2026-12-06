@@ -8,7 +8,7 @@ La sección `#coef2` reúne preparaciones para pruebas coeficiente 2. Lenguaje i
 
 ## Preparación de Historia · diciembre
 
-La preparación `#historia-diciembre` incluye diez secciones con explicaciones previas, ejercicios con pistas y retroalimentación. Incluye refuerzo de orientación en planos, mapa físico y político, clima austral y cerámica diaguita. El avance se guarda en el navegador. El material está basado en la guía y test compartidos; no contiene los documentos ni datos del estudiante.
+La preparación `#historia-diciembre` incluye diez secciones con explicaciones previas, ejercicios con pistas y retroalimentación. Incluye refuerzo de orientación en planos, mapa físico y político, clima austral y cerámica diaguita. Incluye un ensayo de 40 preguntas diferentes a las secciones, con guardado y revisión. El avance se guarda en el navegador. El material está basado en la guía y test compartidos; no contiene los documentos ni datos del estudiante.
 
 ## Historia y Geografía
 
